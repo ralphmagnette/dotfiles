@@ -117,7 +117,7 @@ agent_panel_sort = "priority"
 status_indicators = "symbols"
 
 [ui.toast]
-delivery = "herdr"
+delivery = "terminal"
 
 [ui.sound]
 enabled = true
